@@ -1,4 +1,4 @@
-FROM node:26.13-alpine
+FROM node:26.14-alpine
 
 WORKDIR /app
 COPY package*.json tsconfig*.json ./
